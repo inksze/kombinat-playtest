@@ -1,0 +1,39 @@
+# Kombinat — playtest
+
+To wczesna wersja testowa gry. Dziękuję, że poświęcasz jej czas.
+
+Najbardziej zależy mi na tym, jak się w nią gra: jak prowadzi się auta i jak wyglądają zderzenia, czy sterowanie jest wygodne pieszo i za kierownicą, jak działa strzelanie i czy po prostu dobrze się bawisz.
+
+Nie oceniaj, proszę, oprawy graficznej, oświetlenia ani budowy miasta. To wszystko jest tymczasowe i jeszcze się zmieni.
+
+Klawisz Esc albo przycisk Start otwiera menu pauzy. W ustawieniach znajdziesz wartości deweloperskie, takie jak gęstość ruchu i przechodniów, prędkości oraz modele aut. Zmieniaj je śmiało i sprawdzaj, z czym gra się najlepiej.
+
+Kiedy skończysz, przekaż mi swoje uwagi. Ankietę otworzysz z menu pauzy, wybierając pozycję Feedback.
+
+Dzięki!
+Tomasz / Inksze
+
+## Pobieranie
+
+Każde wydanie zawiera zawsze jeden plik: najnowszą wersję.
+
+| Platforma | Wydanie |
+|---|---|
+| Steam Deck | [steamdeck-test](https://github.com/inksze/kombinat-playtest/releases/tag/steamdeck-test) |
+| Windows | [windows-test](https://github.com/inksze/kombinat-playtest/releases/tag/windows-test) |
+| macOS | [macos-test](https://github.com/inksze/kombinat-playtest/releases/tag/macos-test) |
+
+## Uruchamianie
+
+**Windows.** Rozpakuj plik zip i uruchom `Kombinat.exe`.
+
+**macOS.** Rozpakuj plik zip. Aplikacja nie jest podpisana certyfikatem Apple, więc przy pierwszym uruchomieniu kliknij `Kombinat.app` prawym przyciskiem i wybierz „Otwórz".
+
+**Steam Deck.**
+
+1. W trybie pulpitu otwórz przeglądarkę, zaloguj się do GitHuba i pobierz plik zip z wydania `steamdeck-test`.
+2. Rozpakuj go do prostej ścieżki, na przykład `~/Games/Kombinat/`.
+3. W Steamie wybierz „Dodaj grę” → „Dodaj grę spoza Steama” → „Przeglądaj” i wskaż `Kombinat.exe`.
+4. We właściwościach nowej pozycji otwórz „Zgodność”, zaznacz wymuszenie narzędzia zgodności Steam Play i wybierz najnowszy stabilny Proton. Jeśli gra się nie uruchamia, przełącz na Proton Experimental.
+5. Wróć do trybu gry i uruchom grę z biblioteki (zakładka gier spoza Steama).
+6. Jeśli gałki i przyciski działają jak mysz i klawiatura, w ustawieniach kontrolera gry wybierz szablon „Gamepad”.
