@@ -27,7 +27,13 @@ Każde wydanie zawiera zawsze jeden plik: najnowszą wersję.
 
 **Windows.** Rozpakuj plik zip i uruchom `Kombinat.exe`.
 
-**macOS.** Rozpakuj plik zip. Aplikacja nie jest podpisana certyfikatem Apple, więc przy pierwszym uruchomieniu kliknij `Kombinat.app` prawym przyciskiem i wybierz „Otwórz".
+**macOS.** Aplikacja nie jest podpisana certyfikatem Apple, więc system przy pierwszym uruchomieniu ją zatrzyma. Trzeba mu raz pozwolić:
+
+1. Rozpakuj plik zip i uruchom `Kombinat.app`. Pojawi się komunikat, że Apple nie może sprawdzić aplikacji. Wybierz „Gotowe” (nie „Przenieś do Kosza”).
+2. Otwórz Ustawienia systemowe → Prywatność i ochrona, przewiń w dół do informacji o zablokowanej aplikacji „Kombinat” i kliknij „Otwórz mimo to”.
+3. Potwierdź hasłem lub Touch ID. Kolejne uruchomienia nie wymagają już niczego.
+
+Zamiast tego można w Terminalu wpisać `xattr -dr com.apple.quarantine` i przeciągnąć za to polecenie `Kombinat.app`, a potem nacisnąć Enter.
 
 **Steam Deck.**
 
