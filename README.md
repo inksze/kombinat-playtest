@@ -15,7 +15,7 @@ Tomasz / Inksze
 
 ## Pobieranie
 
-Każde wydanie zawiera zawsze jeden plik: najnowszą wersję.
+Te wydania zawierają zawsze jeden plik: najnowszą wersję. Wersje wysyłane testerom mają też własne, stałe wydania (na przykład [v0.0.46](https://github.com/inksze/kombinat-playtest/releases/tag/v0.0.46)), których pliki się nie zmieniają.
 
 | Platforma | Wydanie |
 |---|---|
@@ -37,7 +37,7 @@ Zamiast tego można w Terminalu wpisać `xattr -dr com.apple.quarantine` i przec
 
 **Steam Deck.**
 
-1. W trybie pulpitu otwórz przeglądarkę, zaloguj się do GitHuba i pobierz plik zip z wydania `steamdeck-test`.
+1. W trybie pulpitu otwórz przeglądarkę i pobierz plik zip z wydania `steamdeck-test`.
 2. Rozpakuj go do prostej ścieżki, na przykład `~/Games/Kombinat/`.
 3. W Steamie wybierz „Dodaj grę” → „Dodaj grę spoza Steama” → „Przeglądaj” i wskaż `Kombinat.exe`.
 4. We właściwościach nowej pozycji otwórz „Zgodność”, zaznacz wymuszenie narzędzia zgodności Steam Play i wybierz najnowszy stabilny Proton. Jeśli gra się nie uruchamia, przełącz na Proton Experimental.
